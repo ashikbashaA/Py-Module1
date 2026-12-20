@@ -1,4 +1,4 @@
-## ASHIK BASHA (26018692)
+## ASHIK BASHA A (26018692)
 
 # 1. Conditional Statements in Python: Even or Odd Checker
 
